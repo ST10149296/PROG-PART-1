@@ -1,0 +1,8 @@
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\bin\Debug\chatBotAmo.exe.config
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\bin\Debug\chatBotAmo.exe
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\bin\Debug\chatBotAmo.pdb
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\obj\Debug\chatBotKamo.csproj.AssemblyReference.cache
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\obj\Debug\chatBotAmo.exe.config
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\obj\Debug\chatBotKamo.csproj.CoreCompileInputs.cache
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\obj\Debug\chatBotAmo.exe
+C:\Users\Student\Downloads\ST10149296_PROG_PART1 (1)\ST10149296_PROG_PART1\chatBotKamo\obj\Debug\chatBotAmo.pdb
